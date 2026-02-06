@@ -1,0 +1,7 @@
+MACHINE|Machine1
+ab3db33d|Soda|Coke|2.5|10|Carbonated
+b238dc1e|Water|Spring Water|1.0|15|Still
+END_MACHINE
+MACHINE|ParterB
+385081a2|Soda|Redbull|5.50|12|Carbonated
+END_MACHINE
